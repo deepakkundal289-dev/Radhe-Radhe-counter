@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radhe Radhe Japa Counter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-pink-100 to-yellow-100 min-h-screen flex flex-col items-center justify-center p-6">
+  <h1 class="text-3xl font-bold text-pink-700 mb-6">🙏 Radhe Radhe Japa Counter 🙏</h1>
+
+  <!-- Counter -->
+  <div class="bg-white shadow-xl rounded-2xl p-8 text-center">
+    <p id="count" class="text-5xl font-extrabold text-pink-600 mb-4">0</p>
+    <button onclick="increment()" class="bg-pink-500 text-white px-6 py-3 rounded-xl text-lg hover:bg-pink-600">Radhe Radhe</button>
+    <button onclick="reset()" class="ml-4 bg-gray-300 text-black px-6 py-3 rounded-xl text-lg hover:bg-gray-400">Reset</button>
+  </div>
+
+  <!-- Affiliate Products -->
+  <div class="mt-10 w-full max-w-2xl grid grid-cols-1 md:grid-cols-2 gap-6">
+    <a class="block rounded-2xl border p-4 hover:shadow" href="https://www.amazon.in/s?k=tulsi+japa+mala&tag=sagar0a532" target="_blank" rel="sponsored nofollow noopener">
+      <h3 class="font-semibold">Tulsi Japa Mala</h3>
+      <p class="text-sm text-neutral-600">108 beads, lightweight, traditional.</p>
+      <span class="text-xs underline">Buy on Amazon</span>
+    </a>
+
+    <a class="block rounded-2xl border p-4 hover:shadow" href="https://www.amazon.in/s?k=radhe+krishna+idol&tag=sagar0a532" target="_blank" rel="sponsored nofollow noopener">
+      <h3 class="font-semibold">Radhe Krishna Idol</h3>
+      <p class="text-sm text-neutral-600">Marble finish, perfect for home temple.</p>
+      <span class="text-xs underline">Buy on Amazon</span>
+    </a>
+
+    <a class="block rounded-2xl border p-4 hover:shadow" href="https://www.amazon.in/s?k=incense+sticks&tag=sagar0a532" target="_blank" rel="sponsored nofollow noopener">
+      <h3 class="font-semibold">Premium Incense Sticks</h3>
+      <p class="text-sm text-neutral-600">Soothing fragrance for prayers.</p>
+      <span class="text-xs underline">Buy on Amazon</span>
+    </a>
+
+    <a class="block rounded-2xl border p-4 hover:shadow" href="https://www.amazon.in/s?k=bhagavad+gita&tag=sagar0a532" target="_blank" rel="sponsored nofollow noopener">
+      <h3 class="font-semibold">Bhagavad Gita</h3>
+      <p class="text-sm text-neutral-600">Hardcover edition with commentary.</p>
+      <span class="text-xs underline">Buy on Amazon</span>
+    </a>
+  </div>
+
+  <script>
+    let count = 0;
+    function increment() {
+      count++;
+      document.getElementById("count").innerText = count;
+    }
+    function reset() {
+      count = 0;
+      document.getElementById("count").innerText = count;
+    }
+  </script>
+</body>
+</html>
